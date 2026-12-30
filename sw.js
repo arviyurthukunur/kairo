@@ -3,7 +3,7 @@
 // The cached copy is only used when you are offline. Messages, the relay, fonts and
 // file uploads are on other sites and are never touched here.
 const CACHE = "kairo-shell-v1";
-const SHELL = ["./", "./index.html", "./kairo.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
+const SHELL = ["./", "./index.html", "./kairo.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
